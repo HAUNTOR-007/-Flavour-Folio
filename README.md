@@ -1,5 +1,7 @@
 # FlavorFolio
 
+# Preview site: https://hauntor-007.github.io/-Flavour-Folio/
+
 A responsive, 100% pure-vegetarian contemporary dining website built with HTML5, CSS3, Bootstrap 5, and vanilla JavaScript.
 
 ## Pages
@@ -66,15 +68,7 @@ git remote add origin https://github.com/<your-username>/<your-repo>.git
 git push -u origin main
 ```
 
-## Deploying to Vercel
 
-`vercel.json` is configured for zero-build static hosting from the repository root with clean URLs enabled:
-
-1. Import your GitHub repository in the [Vercel Dashboard](https://vercel.com/new) and select the `main` branch (or deploy directly via `npx vercel --prod`).
-2. Leave **Framework Preset** as **Other**, **Root Directory** as `./`, and **Build Command** empty (`vercel.json` sets `"framework": null` and `"outputDirectory": "."`).
-3. Click **Deploy**. Future pushes to `origin main` will deploy automatically.
-
-## Deploying to GitHub Pages
 
 1. Push this repository to GitHub (`main` branch).
 2. Open the repository on GitHub and go to **Settings → Pages**.
