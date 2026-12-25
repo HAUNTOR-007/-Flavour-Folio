@@ -1,0 +1,23 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+
+# Vercel
+.vercel
+
+# Environment variables
+.env
+.env*.local
+
+# Dependencies (if local tooling is used)
+node_modules/
+
+# Logs & temp files
+*.log
+*.tmp
