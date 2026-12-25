@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu & Media | FlavorFolio</title>
+    <link rel="icon" type="image/webp" href="images/flavorfolio-emblem.webp">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark pos-sticky">
+        <div class="container-fluid px-lg-4">
+            <a class="navbar-brand premium-text" href="index.html" style="font-size: 1.8rem; letter-spacing: 1px;">
+                <i class="fa-solid fa-utensils"></i> FlavorFolio
+            </a>
+            <div class="d-flex align-items-center gap-2 order-lg-2">
+                <button type="button" class="btn nav-order-btn position-relative" data-open-order aria-label="Open order tray">
+                    <i class="fa-solid fa-bag-shopping me-1"></i>
+                    <span class="d-none d-sm-inline">Order</span>
+                    <span class="badge rounded-pill bg-warning text-dark ms-1 d-none" data-order-count>0</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse order-lg-1" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="components.html">Menu & Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Reservations</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5 flex-grow-1">
+
+        <!-- SECTION: LISTS & LINKS -->
+        <h2 id="menu-section">Our Menu Structure <span class="badge bg-success fs-6 align-middle ms-2">100% Pure Veg</span></h2>
+        <div class="row mb-4">
+            <div class="col-12">
+                <!-- Unordered & Nested List -->
+                <ul>
+                    <li><strong>Starters</strong>
+                        <ul>
+                            <li>Roasted Tomato Basil Soup</li>
+                            <li>Garlic Bread</li>
+                            <li>Stuffed Mushrooms</li>
+                        </ul>
+                    </li>
+                    <li><strong>Main Course</strong></li>
+                    <li><strong>Meals</strong></li>
+                    <li><strong>Desserts</strong></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- INTERACTIVE MENU & FILTER -->
+        <section id="menu-catalog-section" class="mb-5">
+            <div class="row g-3 align-items-center mb-4">
+                <div class="col-lg-5">
+                    <div class="input-group">
+                        <span class="input-group-text bg-transparent border-end-0">
+                            <i class="fa-solid fa-magnifying-glass text-muted"></i>
+                        </span>
+                        <input type="search" id="menuSearchInput" class="form-control border-start-0" placeholder="Search dishes, meals, or ingredients...">
+                    </div>
+                </div>
+                <div class="col-lg-7 d-flex flex-wrap gap-2 justify-content-lg-end">
+                    <button type="button" class="btn menu-filter-btn active" data-category="All" aria-pressed="true">All</button>
+                    <button type="button" class="btn menu-filter-btn" data-category="Starters" aria-pressed="false">Starters</button>
+                    <button type="button" class="btn menu-filter-btn" data-category="Main Course" aria-pressed="false">Main Course</button>
+                    <button type="button" class="btn menu-filter-btn" data-category="Meals" aria-pressed="false">Meals</button>
+                    <button type="button" class="btn menu-filter-btn" data-category="Desserts" aria-pressed="false">Desserts</button>
+                </div>
+            </div>
+            <div id="menuCatalog" class="row g-4"></div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: COMPLEX TABLE -->
+        <h2 id="table-section" class="mt-5">Opening Hours & Events</h2>
+        <div class="table-responsive neu-card p-2 p-sm-3 mb-5">
+            <table class="table table-bordered table-striped table-hover text-center align-middle mb-0 hours-table">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Day</th>
+                        <th>Lunch Time</th>
+                        <th>Dinner Time</th>
+                        <th>Special Event</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>11:00 AM - 3:00 PM</td>
+                        <td>6:00 PM - 10:00 PM</td>
+                        <td>None</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <!-- Rowspan Demo -->
+                        <td rowspan="2">12:00 PM - 4:00 PM</td>
+                        <td>6:00 PM - 11:30 PM</td>
+                        <td>Live Jazz Band</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>6:00 PM - 12:00 AM</td>
+                        <td>Chef's Tasting Menu</td>
+                    </tr>
+                    <tr>
+                        <!-- Colspan Demo -->
+                        <td colspan="4" class="bg-warning fw-bold">Sunday: Closed for Private Events</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <hr>
+
+        <!-- SECTION: MEDIA (Images, Audio, Video) -->
+        <h2 class="mt-5">Restaurant Ambiance (Media)</h2>
+        <div class="row g-4 mb-5 align-items-stretch">
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="media-card">
+                    <!-- Figure & Figcaption for Images -->
+                    <figure class="figure mb-0 w-100">
+                        <!-- Local Image fallback demo + Alt Text + Responsive -->
+                        <div class="img-load-wrap ambiance-img-wrap">
+                            <div class="img-loader-overlay" aria-hidden="true">
+                                <span class="flaflo-loader-badge">
+                                    <i class="fa-solid fa-utensils"></i> FlaFlo
+                                </span>
+                            </div>
+                            <img src="images/menu-item.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=400'" class="figure-img img-fluid rounded w-100 mb-0" style="height: 200px; object-fit: cover;" alt="Interior Dining Area">
+                        </div>
+                        <figcaption class="figure-caption d-flex justify-content-between align-items-center mt-2">
+                            <span>Our main dining hall.</span>
+                            <a href="#space-tour-section" class="text-decoration-none fw-semibold">3D View <i class="fa-solid fa-cube ms-1"></i></a>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="media-card d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-center gap-2 mb-2">
+                            <h5 class="mb-0">Background Music</h5>
+                            <span id="audioTrackBadge" class="dish-tag diet-chef text-nowrap">Featured Audio</span>
+                        </div>
+                        <div class="d-flex flex-column align-items-center my-2">
+                            <div class="sound-widget" id="soundWidget" role="button" tabindex="0" aria-label="Play or pause FlavorFolio background soundtrack" aria-pressed="false">
+                                <canvas id="audioSpectrum" width="392" height="392"></canvas>
+                                <img src="images/flavorfolio-emblem.webp" class="sound-emblem" alt="FlavorFolio Sound Emblem">
+                            </div>
+                            <span class="sound-status-pill mt-2" id="soundWidgetLabel">PLAY SOUNDTRACK</span>
+                            <small id="audioTrackMeta" class="text-muted mt-1">Classical Dining Ensemble · Ready</small>
+                        </div>
+                    </div>
+                    <!-- Audio Element -->
+                    <div>
+                        <audio id="ambianceAudio" controls loop preload="metadata" class="w-100">
+                            <source src="audio/background.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                        <p id="audioStatusNote" class="media-status-note d-none mb-0"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-12 col-lg-4">
+                <div class="media-card">
+                    <h5 class="mb-2">Promo Video</h5>
+                    <!-- Video Element with controls and poster -->
+                    <video id="promoVideo" controls playsinline preload="metadata" poster="images/promo-poster.jpg" class="img-fluid rounded w-100">
+                        <source src="video/promo.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p id="videoStatusNote" class="media-status-note d-none mb-0"></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION: 3D DINING SPACE & FLOOR PLAN -->
+        <section id="space-tour-section" class="mb-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+                <div>
+                    <h3 class="mb-1">3D Dining Space &amp; Floor Plan</h3>
+                    <p class="text-muted small mb-0">Drag to tilt the 3D restaurant space and click any seating zone to preview the hall.</p>
+                </div>
+                <div class="d-flex gap-2">
+                    <button type="button" id="spaceTopViewBtn" class="btn btn-sm btn-outline-dark">Top View</button>
+                    <button type="button" id="spaceResetViewBtn" class="btn btn-sm btn-outline-dark">Reset 3D</button>
+                </div>
+            </div>
+
+            <div class="neu-card p-3 p-md-4">
+                <div class="row g-4 align-items-stretch">
+                    <!-- Interactive 3D Isometric Floor Plan -->
+                    <div class="col-lg-6">
+                        <div id="space3dStage" class="space-3d-stage" aria-label="Interactive 3D floor plan of FlavorFolio dining space">
+                            <div class="space-3d-hint">
+                                <i class="fa-solid fa-hand-pointer me-1"></i> Drag to rotate · Click zone
+                            </div>
+                            <div id="space3dRoom" class="space-3d-room">
+                                <div class="room-wall room-wall-back"></div>
+                                <div class="room-wall room-wall-left"></div>
+
+                                <div class="room-utility util-kitchen">
+                                    <span>Pure-Veg Kitchen</span>
+                                </div>
+                                <div class="room-utility util-entry">
+                                    <span>Entrance</span>
+                                </div>
+
+                                <button type="button" class="space-zone-block zone-main active" data-space-zone="main-hall" aria-pressed="true">
+                                    <span class="zone-block-title">Main Hall</span>
+                                    <span class="zone-block-meta">48 Seats</span>
+                                </button>
+
+                                <button type="button" class="space-zone-block zone-window" data-space-zone="window" aria-pressed="false">
+                                    <span class="zone-block-title">Window</span>
+                                    <span class="zone-block-meta">18 Seats</span>
+                                </button>
+
+                                <button type="button" class="space-zone-block zone-lounge" data-space-zone="lounge" aria-pressed="false">
+                                    <span class="zone-block-title">Jazz Lounge</span>
+                                    <span class="zone-block-meta">16 Seats</span>
+                                </button>
+
+                                <button type="button" class="space-zone-block zone-patio" data-space-zone="patio" aria-pressed="false">
+                                    <span class="zone-block-title">Outdoor Patio</span>
+                                    <span class="zone-block-meta">24 Seats</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selected Zone Photo & Details -->
+                    <div class="col-lg-6 d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <button type="button" class="btn menu-filter-btn active" data-space-zone="main-hall" aria-pressed="true">Main Hall</button>
+                                <button type="button" class="btn menu-filter-btn" data-space-zone="window" aria-pressed="false">Window</button>
+                                <button type="button" class="btn menu-filter-btn" data-space-zone="lounge" aria-pressed="false">Jazz Lounge</button>
+                                <button type="button" class="btn menu-filter-btn" data-space-zone="patio" aria-pressed="false">Outdoor Patio</button>
+                            </div>
+
+                            <div id="spacePhotoWrap" class="img-load-wrap space-preview-wrap mb-3">
+                                <div class="img-loader-overlay" aria-hidden="true">
+                                    <span class="flaflo-loader-badge">
+                                        <i class="fa-solid fa-utensils"></i> FlaFlo
+                                    </span>
+                                </div>
+                                <img id="spaceZoneImg" src="images/space-main-hall.jpg" alt="Main Dining Hall" class="space-preview-img">
+                            </div>
+
+                            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                                <h4 id="spaceZoneTitle" class="mb-0">Main Dining Hall</h4>
+                                <div class="d-flex gap-2">
+                                    <span id="spaceZoneSeating" class="dish-tag diet-chef">Indoor</span>
+                                    <span id="spaceZoneSeats" class="dish-tag">48 Seats</span>
+                                </div>
+                            </div>
+                            <p id="spaceZoneDesc" class="text-muted mb-3">
+                                Spacious central dining room with warm pendant lights, upholstered wooden chairs, and views across the room.
+                            </p>
+                        </div>
+
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2 border-top">
+                            <small id="spaceZoneHighlight" class="text-muted fw-semibold">Best for: Family dinners &amp; group meals</small>
+                            <a id="bookSpaceZoneBtn" href="reservation.html?seating=indoor" class="btn btn-neu-primary px-4">Book This Zone</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: IFRAMES (Map & YouTube) -->
+        <h2 class="mt-5">Find Us</h2>
+        <div class="row g-4 mb-4">
+            <div class="col-12">
+                <div class="neu-card p-2 h-100">
+                    <!-- Google Maps Iframe -->
+                    <iframe class="embed-frame" title="FlavorFolio Location Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.064560707328!2d-122.4194155!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050f14!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1689100000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT INFO & QUICK INQUIRY -->
+        <div class="row g-3 my-4">
+            <div class="col-sm-6 col-md-3">
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h6 class="mb-1">Location</h6>
+                    <p class="small text-muted mb-0">San Francisco, CA</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3">
+                <div class="info-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h6 class="mb-1">Phone</h6>
+                    <p class="small text-muted mb-0"><a href="tel:+1234567890" class="text-decoration-none text-dark">+1 (234) 567-890</a></p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3">
+                <div class="info-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h6 class="mb-1">Email</h6>
+                    <p class="small text-muted mb-0"><a href="mailto:contact@flavorfolio.com" class="text-decoration-none text-dark">contact@flavorfolio.com</a></p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-md-3">
+                <div class="info-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h6 class="mb-1">Service</h6>
+                    <p class="small text-muted mb-0">Mon–Sat · Closed Sun</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="neu-card p-3 p-md-4 mt-4 mb-5">
+            <h4 class="mb-3">Send an Inquiry</h4>
+            <div id="contactSuccess" class="alert alert-success d-none" role="status"></div>
+            <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="contactName" class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="contactName" placeholder="Jane Smith" required minlength="2">
+                        <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="contactEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="contactEmail" placeholder="you@example.com" required>
+                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                        <label for="contactSubject" class="form-label">Subject</label>
+                        <input type="text" class="form-control" id="contactSubject" placeholder="Private event, dietary question, feedback..." required minlength="3">
+                        <div class="invalid-feedback">Please enter a subject (at least 3 characters).</div>
+                    </div>
+                    <div class="col-12">
+                        <label for="contactMessage" class="form-label">Message</label>
+                        <textarea class="form-control" id="contactMessage" rows="3" placeholder="How can we help?" required minlength="10"></textarea>
+                        <div class="invalid-feedback">Please write at least 10 characters.</div>
+                    </div>
+                    <div class="col-12 text-end">
+                        <button type="submit" class="btn btn-neu-primary px-4">Send Message</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Back to top link -->
+    <div class="text-center my-4">
+        <a href="#top" class="btn btn-outline-dark">Back to Top</a>
+    </div>
+
+    <button type="button" id="scrollTopBtn" class="btn btn-dark pos-fixed rounded-circle scroll-top-btn" title="Go to top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <footer class="bg-dark text-white text-center p-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">© 2026 FlavorFolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script defer src="js/script.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

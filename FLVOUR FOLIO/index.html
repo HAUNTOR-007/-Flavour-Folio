@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- HTML Structure & Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlavorFolio | Contemporary Dining</title>
+    <link rel="icon" type="image/webp" href="images/flavorfolio-emblem.webp">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Internal CSS Demonstration -->
+    <style>
+        .internal-css-demo {
+            border-bottom: 2px solid #d4af37;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Bootstrap Navbar (Sticky Position) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark pos-sticky">
+        <div class="container-fluid px-lg-4">
+            <!-- Inline CSS Demonstration -->
+            <a class="navbar-brand premium-text" href="index.html" style="font-size: 1.8rem; letter-spacing: 1px;">
+                <i class="fa-solid fa-utensils"></i> FlavorFolio
+            </a>
+            <div class="d-flex align-items-center gap-2 order-lg-2">
+                <button type="button" class="btn nav-order-btn position-relative" data-open-order aria-label="Open order tray">
+                    <i class="fa-solid fa-bag-shopping me-1"></i>
+                    <span class="d-none d-sm-inline">Order</span>
+                    <span class="badge rounded-pill bg-warning text-dark ms-1 d-none" data-order-count>0</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse order-lg-1" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="components.html">Menu & Media</a></li>
+                    <li class="nav-item"><a class="nav-link" href="reservation.html">Reservations</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section (ID Selector & Backgrounds) -->
+    <header id="hero-section">
+        <!-- Semantic Element & Text Formatting -->
+        <h1 class="text-white display-1 fade-in">Experience <span class="premium-text">Excellence</span></h1>
+        <p class="text-light fs-4 mb-4">A symphony of flavors in every bite.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="reservation.html" class="btn btn-outline-light btn-lg btn-custom">Book a Table</a>
+            <a href="components.html#menu-catalog-section" class="btn btn-light btn-lg fw-semibold">Explore Menu</a>
+        </div>
+    </header>
+
+    <!-- 3. Main Content Container -->
+    <main class="container my-5 flex-grow-1">
+
+        <!-- Breadcrumb & Badge -->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Overview <span class="badge bg-danger">New</span></li>
+            </ol>
+        </nav>
+
+        <!-- Bootstrap Grid System (row, col-md, col-lg) -->
+        <div class="row mb-5 text-center">
+            <div class="col-12">
+                <h2 class="internal-css-demo">Featured Dishes</h2>
+                <p class="subtitle">Curated by our Master Chef</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card h-100 neu-card neu-card-interactive">
+                    <div class="img-load-wrap featured-img-wrap">
+                        <div class="img-loader-overlay" aria-hidden="true">
+                            <span class="flaflo-loader-badge">
+                                <i class="fa-solid fa-utensils"></i> FlaFlo
+                            </span>
+                        </div>
+                            <img src="images/signature-veg-meal.jpg" class="card-img-top" decoding="async" alt="Chef's Signature Veg Meal">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-baseline mb-1">
+                            <h5 class="card-title mb-0">Signature Veg Meal</h5>
+                            <span class="fw-bold">₹600</span>
+                        </div>
+                        <p class="card-text">Starter soup, herb-grilled paneer or truffle pasta, garlic sourdough, and warm dessert.</p>
+                    </div>
+                    <div class="card-footer border-top-0 pt-0 pb-3">
+                        <button type="button" class="btn btn-neu-primary w-100" data-dish-id="signature-veg-meal">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card h-100 neu-card neu-card-interactive">
+                    <div class="img-load-wrap featured-img-wrap">
+                        <div class="img-loader-overlay" aria-hidden="true">
+                            <span class="flaflo-loader-badge">
+                                <i class="fa-solid fa-utensils"></i> FlaFlo
+                            </span>
+                        </div>
+                            <img src="images/truffle-pasta.jpg" class="card-img-top" decoding="async" alt="Pasta">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-baseline mb-1">
+                            <h5 class="card-title mb-0">Truffle Pasta</h5>
+                            <span class="fw-bold">₹450</span>
+                        </div>
+                        <p class="card-text">Handmade fettuccine tossed in a rich black truffle cream sauce.</p>
+                    </div>
+                    <div class="card-footer border-top-0 pt-0 pb-3">
+                        <button type="button" class="btn btn-neu-primary w-100" data-dish-id="truffle-pasta">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-sm-12 col-md-4 col-lg-4">
+                <div class="card h-100 neu-card neu-card-interactive">
+                    <div class="img-load-wrap featured-img-wrap">
+                        <div class="img-loader-overlay" aria-hidden="true">
+                            <span class="flaflo-loader-badge">
+                                <i class="fa-solid fa-utensils"></i> FlaFlo
+                            </span>
+                        </div>
+                            <img src="images/chocolate-lava.jpg" class="card-img-top" decoding="async" alt="Dessert">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-baseline mb-1">
+                            <h5 class="card-title mb-0">Chocolate Lava</h5>
+                            <span class="fw-bold">₹200</span>
+                        </div>
+                        <p class="card-text">Warm chocolate cake with a molten center and vanilla bean ice cream.</p>
+                    </div>
+                    <div class="card-footer border-top-0 pt-0 pb-3">
+                        <button type="button" class="btn btn-neu-primary w-100" data-dish-id="chocolate-lava">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="my-5"> <!-- Horizontal Rule -->
+
+        <!-- Bootstrap Accordion -->
+        <div class="row">
+            <div class="col-md-8 mx-auto">
+                <h3 class="text-center mb-4">Frequently Asked Questions</h3>
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Do you have vegetarian options?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, our entire menu is 100% pure vegetarian, with vegan-friendly options available across Starters, Main Course, and Meals on our <a href="components.html#menu-catalog-section">Menu &amp; Media</a> page.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                What are your dining hours?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Monday–Thursday we serve Lunch (11:00 AM – 3:00 PM) and Dinner (6:00 PM – 10:00 PM), with extended weekend service on Friday and Saturday. On Sundays we are closed for private events.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Can I modify or cancel a reservation?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes, bookings can be cancelled directly from your upcoming reservations list on the <a href="reservation.html">Reservations</a> page or by calling <a href="tel:+1234567890">+1 (234) 567-890</a> at least 2 hours ahead.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Fixed Scroll to Top Button (Fixed Position Demo) -->
+    <button type="button" id="scrollTopBtn" class="btn btn-dark pos-fixed rounded-circle scroll-top-btn" title="Go to top" aria-label="Scroll back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">© 2026 FlavorFolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap & JS -->
+    <script defer src="js/script.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
